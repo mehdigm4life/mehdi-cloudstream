@@ -1,0 +1,42 @@
+ملف نصي تجريبي أضيف عبر وكيل Arena.ai
+========================================
+
+اسم المستودع : mehdi-cloudstream
+الوصف        : Arabic providers repository for CloudStream
+الفرع        : arena/b61909e6-mehdi-cloudstream
+التاريخ       : 2026-12-07
+
+الغرض من هذا الملف
+------------------
+هذا الملف هو ملف نصي (txt) أُضيف لغرض إنشاء طلب سحب (Pull Request)
+تجريبي على المستودع، والتحقق من سير العملية بشكل كامل من الفرع
+الجديد إلى الفرع الرئيسي master.
+
+محتويات المستودع (المزوّدات)
+-----------------------------
+AkwamProvider
+Anime4upPack
+AnimeBlkomProvider
+AnimeiatProvider
+ArabSeedProvider
+CimaNowProvider
+EgyBestProvider  (معطّل في settings.gradle.kts)
+EgyDeadProvider
+Extractors
+FajerShowProvider
+FaselHDProvider
+FushaarProvider
+GateAnimeProvider
+MovizlandProvider
+MyCimaProvider
+Shahid4uProvider
+
+ملاحظات البناء
+--------------
+- نظام البناء : Gradle (Kotlin DSL) عبر gradlew
+- إعدادات المشروع : settings.gradle.kts / build.gradle.kts
+- سير عمل CI : .github/workflows/build.yml
+
+ملاحظة
+------
+هذا الملف لا يحتوي على أي كود أو أسرار، وهو آمن للحذف في أي وقت.
